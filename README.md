@@ -7,7 +7,7 @@ The project focuses on mastering complex grid layouts, clean structure, and resp
 
 ## 🔥 Live Preview
 
-> (Add your live link here GitHub Pages)
+> (https://mo-yes.github.io/GRID-MASTERCLASS/)
 
 ---
 
